@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Registration Form</string>
+    <string-array name="gender_options">
+        <item>Laki-Laki</item>
+        <item>Perempuan</item>
+        <item>Tidak ingin memberitahu</item>
+    </string-array>
+</resources>
