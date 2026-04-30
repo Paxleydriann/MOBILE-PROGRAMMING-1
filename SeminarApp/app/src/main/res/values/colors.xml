@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="himatif_white">#FFFFFF</color>
+
+    <!-- Tema Merah HIMATIF -->
+    <!-- Warna merah utama untuk branding -->
+    <color name="himatif_light">#D32F2F</color>
+    <!-- Warna merah gelap untuk status bar/aksen -->
+    <color name="himatif_dark">#7B1D1D</color>
+</resources>

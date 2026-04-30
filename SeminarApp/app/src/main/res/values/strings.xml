@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SeminarApp</string>
+
+
+    <string-array name="seminar_options">
+        <item>Pilih Seminar...</item>
+        <item>Business Plan</item>
+        <item>Hackathon</item>
+        <item>Internet of Things</item>
+        <item>RPA and Automation</item>
+        <item>Data Analyze</item>
+    </string-array>
+</resources>
